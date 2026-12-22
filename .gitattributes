@@ -12,3 +12,5 @@
 app.config text eol=crlf
 packages.config text eol=crlf
 *.cs text
+# Skyrim interface translations are UTF-16 LE + BOM: store as UTF-8 in git, convert back on checkout
+**/Interface/Translations/*.txt text working-tree-encoding=UTF-16LE-BOM eol=crlf

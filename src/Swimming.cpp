@@ -1,6 +1,7 @@
 #include "Swimming.h"
 
 #include "Config.h"
+#include "Util.hpp"
 
 namespace Swimming
 {
@@ -32,7 +33,16 @@ namespace Swimming
         using st = RE::hkpCharacterStateType;
         using cf = RE::CHARACTER_FLAGS;
 
-        if (!a_actor || a_actor->IsAnimationDriven())
+        if (!a_actor) return;
+
+        // Show the submerge tutorial on the not-swimming -> swimming transition.
+        // Checked before the early returns below so the transition can't be missed.
+        static bool wasSwimming = false;
+        const bool swimming = IsSwimming(a_actor);
+        if (swimming && !wasSwimming) Util::ShowSubmergeTutorial();
+        wasSwimming = swimming;
+
+        if (a_actor->IsAnimationDriven())
         {
             g_isUnderwater = false;
             return;
@@ -91,7 +101,7 @@ namespace Swimming
         // Drifting - floating fix, water inertia compatibility
         if (ctrl->flags.any(cf::kSupport, cf::kHasPotentialSupportManifold))
         {
-            if (submerge < Config::kDiveSubmergeThreshold + 0.1f) return;
+            if (submerge < Config::kDiveSubmergeThreshold) return;
         }
         else
         {
@@ -118,7 +128,9 @@ namespace Swimming
         float waterZ;
         if (cell->GetWaterHeight(pos, waterZ))
         {
-            const float targetZ = waterZ + Config::GetSurfaceZOffset();
+            const float depth = waterZ - pos.z;
+            const float actorHeight = (submerge > 0.0f && submerge < 1.0f && depth > 0.0f) ? depth / submerge : 128.0f;
+            const float targetZ = waterZ - actorHeight * ModSettings::surfaceClampLevel.GetValue();
             const float signedDiff = targetZ - pos.z;  // diff to supposed swimming Z, not water surface
             {
                 // Submerge start

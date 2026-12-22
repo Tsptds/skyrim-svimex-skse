@@ -1,0 +1,2 @@
+$SubmergeTutorialTitle	Submerge Tutorial
+$SubmergeTutorialDesc	Press [Sneak] to dive beneath the surface. Swim upward to rise back and tread water.

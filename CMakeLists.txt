@@ -2,7 +2,7 @@ cmake_minimum_required(VERSION 3.25)
 
 project(
         Svimex
-        VERSION 1.1.3
+        VERSION 1.1.4
         LANGUAGES CXX)
 set(PROJECT_LICENSE "GPL-3.0")
 set(PROJECT_FRIENDLY_NAME ${PROJECT_NAME})
@@ -15,7 +15,7 @@ list(APPEND CMAKE_MODULE_PATH "${PROJECT_SOURCE_DIR}/cmake")
 include(GNUInstallDirs)
 include(addpluginsources)
 include(pluginconfig)
-# REX::INI (ModSettings.h) - CommonLibSSE-NG v17+ replaced REX_OPTION_INI with this option
+# REX::INI - CommonLibSSE-NG v17+ replaced REX_OPTION_INI with this option
 set(COMMONLIB_INI ON CACHE BOOL "Enable REX::INI settings support" FORCE)
 include(plugintarget)
 include(pluginpackage)
