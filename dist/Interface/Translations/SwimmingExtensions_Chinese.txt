@@ -1,0 +1,2 @@
+$SubmergeTutorialTitle	教學：潛水
+$SubmergeTutorialDesc	按下 [Sneak] 即可潛入水面之下。向上游即可浮回水面並踩水漂浮。

@@ -2,13 +2,13 @@
 #include "Hooks.h"
 #include "Config.h"
 #include "InputHandler.h"
+#include "Util.hpp"
 
 namespace this_plugin
 {
     void GameEventHandler::onLoad()
     {
         ModSettings::ReadINI();
-        Config::kSurfaceClampSubmergeLevel = ModSettings::surfaceClampLevel.GetValue();
     }
 
     void GameEventHandler::onPostLoad() { INFO("onPostLoad()"); }
@@ -20,6 +20,7 @@ namespace this_plugin
     void GameEventHandler::onDataLoaded()
     {
         // INFO("onDataLoaded()");
+        Util::CacheForms();
         Hooks::Install();
         InputHandler::Register();
     }

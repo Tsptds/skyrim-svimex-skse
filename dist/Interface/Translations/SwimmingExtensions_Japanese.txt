@@ -1,0 +1,2 @@
+$SubmergeTutorialTitle	チュートリアル: 潜水
+$SubmergeTutorialDesc	[Sneak]で水中に潜ります。上に向かって泳ぐと水面まで浮上し、立ち泳ぎに戻ります。

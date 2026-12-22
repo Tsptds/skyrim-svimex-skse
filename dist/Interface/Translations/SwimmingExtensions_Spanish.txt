@@ -1,0 +1,2 @@
+$SubmergeTutorialTitle	Tutorial: inmersión
+$SubmergeTutorialDesc	Pulsa [Sneak] para sumergirte bajo la superficie. Nada hacia arriba para volver a subir y mantenerte a flote.

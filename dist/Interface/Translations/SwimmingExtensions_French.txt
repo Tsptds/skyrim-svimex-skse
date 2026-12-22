@@ -1,0 +1,2 @@
+$SubmergeTutorialTitle	Tutoriel : plongée
+$SubmergeTutorialDesc	Appuyez sur [Sneak] pour plonger sous la surface. Nagez vers le haut pour remonter et faire du surplace.

@@ -1,0 +1,2 @@
+$SubmergeTutorialTitle	Tutorial: immersione
+$SubmergeTutorialDesc	Premi [Sneak] per immergerti sotto la superficie. Nuota verso l'alto per riemergere e restare a galla.

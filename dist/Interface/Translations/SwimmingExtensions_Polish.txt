@@ -1,0 +1,2 @@
+$SubmergeTutorialTitle	Samouczek: nurkowanie
+$SubmergeTutorialDesc	Naciśnij [Sneak], aby zanurkować pod powierzchnię. Płyń w górę, aby się wynurzyć i utrzymać na wodzie.

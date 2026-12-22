@@ -1,0 +1,2 @@
+$SubmergeTutorialTitle	Tutorial: Tauchen
+$SubmergeTutorialDesc	Drückt [Sneak], um unter die Oberfläche zu tauchen. Schwimmt nach oben, um wieder aufzutauchen und Wasser zu treten.
