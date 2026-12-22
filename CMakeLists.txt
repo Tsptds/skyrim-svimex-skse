@@ -1,5 +1,4 @@
 cmake_minimum_required(VERSION 3.25)
-add_compile_definitions(REX_OPTION_INI)
 
 project(
         Svimex
@@ -16,6 +15,8 @@ list(APPEND CMAKE_MODULE_PATH "${PROJECT_SOURCE_DIR}/cmake")
 include(GNUInstallDirs)
 include(addpluginsources)
 include(pluginconfig)
+# REX::INI (ModSettings.h) - CommonLibSSE-NG v17+ replaced REX_OPTION_INI with this option
+set(COMMONLIB_INI ON CACHE BOOL "Enable REX::INI settings support" FORCE)
 include(plugintarget)
 include(pluginpackage)
 include("${PROJECT_SOURCE_DIR}/local.cmake" OPTIONAL)
